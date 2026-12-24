@@ -8,13 +8,13 @@ abstract: "Recently, Mahloujifar and Mahmoody (TCC’17) studied attacks against
   ‘targeted’ poisoning model in which the adversary’s goal is to increase the loss
   of the trained hypothesis over a particular test example. At the heart of their
   attack was an efficient algorithm to bias the average output of any bounded real-valued
-  function through $p$-tampering. \r In this work, we present new biasing attacks
+  function through $p$-tampering.  In this work, we present new biasing attacks
   for biasing the average output of bounded real-valued functions. Our new biasing
   attacks achieve in \\emph{polynomial-time} the the best bias  achieved by MM16 through
   an \\emph{exponential} time $p$-tampering attack.  Our improved biasing attacks,
   directly imply improved $p$-tampering attacks against learners in the targeted poisoning
   model. As a bonus, our attacks come with considerably simpler analysis compared
-  to previous attacks.  \r We also  study the possibility of PAC learning under $p$-tampering
+  to previous attacks.   We also  study the possibility of PAC learning under $p$-tampering
   attacks in the \\emph{non-targeted} (aka indiscriminate) setting where the adversary’s
   goal is  to increase the risk of the generated hypothesis (for a random test example).
   We show that PAC learning is  \\emph{possible} under $p$-tampering poisoning attacks
