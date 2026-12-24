@@ -20,6 +20,7 @@ lastpage: 151
 page: 128-151
 order: 128
 cycles: false
+bibtex_author: Cesa-Bianchi, Nicol{\`{o}} and Shamir, Ohad
 author:
 - given: Nicolò
   family: Cesa-Bianchi

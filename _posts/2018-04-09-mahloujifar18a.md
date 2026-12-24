@@ -34,6 +34,7 @@ lastpage: 596
 page: 572-596
 order: 572
 cycles: false
+bibtex_author: Mahloujifar, Saeed and Diochnos, Dimitrios I. and Mahmoody, Mohammad
 author:
 - given: Saeed
   family: Mahloujifar
